@@ -6,6 +6,8 @@ A readable tablet instead of the newspaper in Nivalis Nights
 
 **[Download v1.4](https://github.com/RetchERez/Nivalis-Tablet/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/193) · [Legal notice](LEGAL.md)
 
+![Tablet](images/screenshot-1.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
